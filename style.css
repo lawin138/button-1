@@ -80,9 +80,9 @@ body {
 
 .btn {
   display: flex;
-  justify-content: center;
   flex-direction: column;
   align-items: center;
+  margin-top: 20px;
   max-width: 500px;
   height: auto;
 }
@@ -114,7 +114,8 @@ body {
   background-size: cover;
   background-position: center center;
   width: 500px;
-}
-.btn .pic .active {
   display: none;
+}
+.active {
+  display: block;
 }
