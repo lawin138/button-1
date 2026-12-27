@@ -1,7 +1,7 @@
 'use strict';
-const btn = document.querySelector('.btn');
-const pic = document.querySelector('.pic .active');
+const spanBtn = document.querySelector('.span');
+const pic = document.querySelector('.pic');
 
-btnActive();
-
-function btnActive() {}
+spanBtn.addEventListener('click', () => {
+  pic.classList.toggle('active');
+});

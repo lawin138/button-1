@@ -97,11 +97,10 @@ body {
   color: #c01585;
   width: 70px;
   height: 70px;
-  margin-bottom: 30px;
   border-radius: 50%;
   background-image: -webkit-linear-gradient(bottom left, #ffffff, #363636);
   box-shadow:
-    0 0 5px 0 rgba(0, 0, 0, o.5) inset,
+    0 0 5px 0 rgba(0, 0, 0, 0.5) inset,
     2px 3px 5px 0 rgba(0, 0, 0, 0.5);
   border: 0.5px solid #c2c1c1;
   cursor: pointer;
@@ -110,12 +109,14 @@ body {
 .btn .span:hover {
   color: #0000ff;
 }
-.btn .pic {
+.btn .pic.active {
+  background-image: url('./image/dog.png');
   background-size: cover;
   background-position: center center;
   width: 500px;
+  height: 300px;
   display: none;
 }
-.active {
+.btn .pic.active {
   display: block;
 }
