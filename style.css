@@ -82,7 +82,7 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  margin-top: 20px;
+  margin: 20px 0;
   max-width: 500px;
   height: auto;
 }
@@ -110,6 +110,7 @@ body {
   color: #0000ff;
 }
 .btn .pic.active {
+  margin-top: 20px;
   background-image: url('./image/dog.png');
   background-size: cover;
   background-position: center center;
